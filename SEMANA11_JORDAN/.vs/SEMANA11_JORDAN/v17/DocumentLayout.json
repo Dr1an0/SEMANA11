@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\SEMANA11_JORDAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59A5B34A-1B74-403B-A58F-C6D644538466}|..\\EJERCICIO7\\EJERCICIO7.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4ADF0A-BF9E-47A4-AB8E-013AC20E7F32}|..\\EJERCICIO4\\EJERCICIO4.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B687FA17-495D-4C92-A795-F61764D0029A}|..\\EJERCICIO5\\EJERCICIO5.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF5CBDC2-2C7F-4A7C-B579-2EA83A52F9D3}|..\\EJERCICIO6\\EJERCICIO6.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F7C7142-A701-402D-A813-2739F5774EF1}|..\\EJERCICIO3\\EJERCICIO3.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2637B83-9C8C-496D-9F8B-68528FB8429E}|..\\EJERCICIO2\\EJERCICIO2.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BA4E8A8-4878-4BDE-B8A0-AE222BA5CFDF}|SEMANA11_JORDAN.csproj|c:\\users\\upn\\desktop\\uwuwuwuwuwuwuwuwuwuwuwuwuwu\\semana11_jordan\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BA4E8A8-4878-4BDE-B8A0-AE222BA5CFDF}|SEMANA11_JORDAN.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO7\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO7\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO7\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO7\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:52:01.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO6\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO6\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO6\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:32:11.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO5\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO5\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:23:30.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO4\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO4\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:15:17.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO3\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO3\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO3\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T20:06:05.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EJERCICIO2\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\EJERCICIO2\\Program.cs",
+              "RelativeToolTip": "..\\EJERCICIO2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:56:53.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\SEMANA11_JORDAN\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\UWUWUWUWUWUWUWUWUWUWUWUWUWU\\SEMANA11_JORDAN\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T19:32:10.663Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
